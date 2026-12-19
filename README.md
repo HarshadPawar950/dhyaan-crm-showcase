@@ -1,12 +1,12 @@
 # Dhyaan CRM — case study
 
-The CRM I build and run for **Dhyaan Enterprises** ([crm.dhyaanenterprises.in](https://crm.dhyaanenterprises.in), staff login only), a real estate brokerage in Vashi, Navi Mumbai. Since 8 Dec 2026 it has been the company's main system, used every day by the pre-sales callers, sales team and managers.
+The CRM I built and ran for **Dhyaan Enterprises** ([crm.dhyaanenterprises.in](https://crm.dhyaanenterprises.in), staff login only), a real estate brokerage in Vashi, Navi Mumbai. Since 8 Dec 2026 it has been the company's main system, used every day by the pre-sales callers, sales team and managers.
 
 > The real code is a private company repository. This repo shows **what it does and how it's built**: screenshots from the test database (fake names, phone numbers blurred) and a few code samples I'm allowed to show. There is no client data, configuration or secrets here.
 
 **Stack:** Laravel 13 · PHP 8.3 · PostgreSQL 18 · Blade · nginx · DigitalOcean (Ubuntu 24.04) · WhatsApp Cloud API · Resend (email) · PHPUnit · Playwright
 
-**My role:** Full-Stack Developer (Oct 2026 – present). I plan each feature with the business owner, build it, test it, write its deploy and rollback scripts, and run the production deploys.
+**My role:** Full-Stack Developer (Oct – Dec 2026). I planned each feature with the business owner, built it, tested it, wrote its deploy and rollback scripts, and ran the production deploys.
 
 ---
 
