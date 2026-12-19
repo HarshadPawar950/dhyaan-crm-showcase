@@ -1,6 +1,6 @@
 # Dhyaan CRM — case study
 
-The CRM I build and run for **Dhyaan Enterprises**, a real estate brokerage in Vashi, Navi Mumbai. Since 8 Dec 2026 it has been the company's main system, used every day by the pre-sales callers, sales team and managers.
+The CRM I build and run for **Dhyaan Enterprises** ([crm.dhyaanenterprises.in](https://crm.dhyaanenterprises.in), staff login only), a real estate brokerage in Vashi, Navi Mumbai. Since 8 Dec 2026 it has been the company's main system, used every day by the pre-sales callers, sales team and managers.
 
 > The real code is a private company repository. This repo shows **what it does and how it's built**: screenshots from the test database (fake names, phone numbers blurred) and a few code samples I'm allowed to show. There is no client data, configuration or secrets here.
 
@@ -40,7 +40,7 @@ Calls happen only inside a calling window (a setting, 7 AM–11 PM by default).
 
 - **Privacy by design.** Every phone number is stored twice: *encrypted* (so it can be read back) and as an *HMAC hash* (so it can be searched and de-duplicated without decrypting anything). Numbers are masked for anyone who doesn't own the lead. Phones, emails and tokens are never written to logs. See [`HasPhone.php`](code-samples/HasPhone.php).
 - **Permissions are data, not code.** Five roles (admin, manager, pre-sales, sales, developer-caller). Permissions are database rows, so changing who sees what needs no code change.
-- **Tested.** 47 feature test files (~440 tests) run against a real PostgreSQL database in Docker. They cover access rules (for example, a pre-sales user opening someone else's lead gets a 403), dialler outcomes, WhatsApp, office hours and a secret-scan test. Every screen is screenshotted with Playwright at phone (360 px) and desktop (1440 px) width.
+- **Tested.** 539 automated tests across 47 feature test files run against a real PostgreSQL database in Docker. They cover access rules (for example, a pre-sales user opening someone else's lead gets a 403), dialler outcomes, WhatsApp, office hours and a secret-scan test. Every screen is screenshotted with Playwright at phone (360 px) and desktop (1440 px) width.
 - **Safe deploys.** Each change ships with its own deploy script *and* rollback script (100+ so far): a read-only dry run, then a backup, maintenance mode, code, migrations, a proof check and a printed undo command. Database writes run inside a single transaction.
 - **Backups & recovery.** Encrypted nightly backups and a written disaster-recovery plan.
 
